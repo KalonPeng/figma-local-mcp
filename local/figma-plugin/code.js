@@ -758,7 +758,7 @@ async function createRectangle(params) {
 
 // Local extension: create a page and optionally switch to it.
 async function createPage(params) {
-  const { name = "三谦 MCP 测试页", switchTo = true } = params || {};
+  const { name = "MCP 测试页", switchTo = true } = params || {};
   const page = await figma.createPage();
   if (typeof name === "string" && name.trim()) page.name = name.trim();
   if (switchTo !== false) {

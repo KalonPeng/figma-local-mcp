@@ -397,7 +397,7 @@ server.tool(
   async ({ name, switchTo }: any) => {
     try {
       const result = await sendCommandToFigma("create_page", {
-        name: name || "三谦 MCP 测试页",
+        name: name || "MCP 测试页",
         switchTo: switchTo !== false,
       });
       return {

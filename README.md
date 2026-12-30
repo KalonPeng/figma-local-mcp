@@ -114,7 +114,7 @@ local/figma-mcp.mjs ──► dist/server.local.mjs（MCP 服务，47 工具）
 - `local/figma-plugin/{code.js,ui.html,manifest.json}`：运行在 Figma 里的开发插件（非构建产物）。
 - `local/figma-mcp.mjs`：跨平台启动器（自动拉起中继 + 运行 stdio 服务）。
 - `local/relay.mjs`：本地 WebSocket 中继（仅回环；WSL 自动可达监听）。
-- `local/stop-relay.mjs`、`local/relay-*.pid`：跨平台停止辅助。
+- `local/stop-relay.mjs`、`local/.relay-*.pid`：跨平台停止辅助。
 - `src/talk_to_figma_mcp/server.ts`：MCP 工具源码；`scripts/build-local.mjs` 用 esbuild 打包到 `dist/server.local.mjs`，同时移除会打印 payload 的 logger 配置。
 - `local/figma-mcp.sh` / `local/build-server.sh`：macOS/Linux 兼容 shell 入口（Windows 不需要）。
 
@@ -137,7 +137,7 @@ npm run stop:relay       # 停止由当前版本启动的本地中继
 - Figma 插件 manifest 网络权限仅 `ws://localhost:3055`；不要改回外部域名或重新加入统计 SDK。
 - 中继默认只监听 `127.0.0.1`；WSL 自动监听 `0.0.0.0` 时请仅在可信本机/网络使用，或配置 `FIGMA_RELAY_HOST`。
 - 不要提交 `node_modules/`、`dist/`、`local/relay.log`、`.pid` 文件、本地备份、测试截图或任何 profile/凭据。
-- 本仓库不包含任何 Figma 登录凭据或三谦/公司内部数据；MCP 仅操作当前运行插件的 Figma 文件。
+- 本仓库不包含任何 Figma 登录凭据、公司内部资料或创作者私有设计稿；MCP 仅操作当前运行插件的 Figma 文件。
 
 ## 许可证与致谢
 

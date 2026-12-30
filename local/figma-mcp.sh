@@ -1,5 +1,5 @@
 #!/bin/sh
-# POSIX launcher shim kept for existing macOS/三谦 bundle configs.
+# POSIX launcher shim kept for legacy macOS launcher configs.
 # Prefer "node local/figma-mcp.mjs" (or npm run mcp:local) on new setups.
 set -eu
 LOCAL_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)

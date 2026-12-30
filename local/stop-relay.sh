@@ -6,7 +6,7 @@ PIDS="$(lsof -nP -tiTCP:3055 -sTCP:LISTEN 2>/dev/null || true)"
 for pid in $PIDS; do
   cmd="$(ps -p "$pid" -o command= 2>/dev/null || true)"
   case "$cmd" in
-    *"figma-talk/local/relay.mjs"*) kill "$pid" && echo "Stopped local relay pid $pid" ;;
+    *"/local/relay.mjs"*) kill "$pid" && echo "Stopped local relay pid $pid" ;;
     *) echo "Port 3055 is held by another process: $cmd"; exit 1 ;;
   esac
 done

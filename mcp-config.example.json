@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "figma": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/figma-talk/local/figma-mcp.mjs"
+      ],
+      "env": {
+        "FIGMA_RELAY_PORT": "3055"
+      }
+    }
+  }
+}

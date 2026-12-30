@@ -1,0 +1,26 @@
+{
+  "name": "figma-local-mcp",
+  "version": "0.1.0",
+  "description": "Local-first Figma MCP bridge for any stdio MCP agent, with compact floating UI and batch font tools",
+  "private": false,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build:local": "node scripts/build-local.mjs",
+    "mcp:local": "node local/figma-mcp.mjs",
+    "relay:local": "node local/relay.mjs",
+    "stop:relay": "node local/stop-relay.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.13.1",
+    "uuid": "14.0.3",
+    "ws": "8.23.4",
+    "zod": "3.22.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Figma MCP · 本地",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": [
+    "figma",
+    "figjam"
+  ],
+  "permissions": [],
+  "networkAccess": {
+    "allowedDomains": [
+      "ws://localhost:3055"
+    ],
+    "devAllowedDomains": [
+      "ws://localhost:3055"
+    ],
+    "reasoning": "Local-only bridge to the MCP relay on localhost:3055; external network access removed."
+  },
+  "documentAccess": "dynamic-page"
+}

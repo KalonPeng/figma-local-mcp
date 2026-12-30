@@ -1,0 +1,24 @@
+node_modules/
+.cursor/
+.env
+dist/
+docs/
+
+# Local-only runtime artifacts, private configs and review/backup snapshots.
+# Keep source: local/figma-plugin/, local/*.mjs, local/*.sh
+local/relay.log
+local/.relay-*.pid
+local/build-prototype.mjs
+local/backup/
+local/compact-review/
+local/logo-review/
+local/power-review/
+local/indicator-study/
+local/single-row/
+local/prototype-assets/
+local/test-*.png
+local/font-*.png
+local/*-preview.png
+local/*-state.png
+README-本地试用.md
+bundle/
